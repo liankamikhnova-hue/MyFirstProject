@@ -1,5 +1,5 @@
 package main
 
 func greeting() {
-    println("Hello from feature branch!")
+    println("Hello from new feature!")
 }
